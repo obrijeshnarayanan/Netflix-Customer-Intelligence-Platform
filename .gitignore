@@ -1,0 +1,86 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw and generated datasets
+data/raw/
+*.csv
+*.xlsx
+*.parquet
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Trained models and vector indexes
+*.joblib
+*.pkl
+*.pickle
+*.faiss
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+
+# Generated intermediate directories
+cleaned_data/
+aggregated_data/
+integrated_data/
+master_data/
+feature_engineering/
+
+# Generated analytical outputs
+# Preserve Markdown documentation
+eda_results/*
+!eda_results/*.md
+
+customer_segmentation/*
+!customer_segmentation/*.md
+
+churn_prediction/*
+!churn_prediction/*.md
+
+churn_prediction_v2/*
+!churn_prediction_v2/*.md
+
+customer_lifetime_value/*
+!customer_lifetime_value/*.md
+
+retention_recommendation/*
+!retention_recommendation/*.md
+
+# Copilot generated artifacts
+generative_ai_copilot/knowledge_*
+generative_ai_copilot/*report*.json
+generative_ai_copilot/*log*.json
+
+# Redundant nested project folder
+/Netflix_GitHub/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Local backups and generated copilot answers
+/README.previous.md
+*.bak
+/generative_ai_copilot/copilot_answers*.json
